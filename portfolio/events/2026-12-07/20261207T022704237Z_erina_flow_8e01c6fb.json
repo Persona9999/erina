@@ -1,0 +1,12 @@
+{
+	"schema_version": 1,
+	"kind": "flow",
+	"at_utc": "2026-12-07T02:27:04.2375169Z",
+	"persona": "erina",
+	"symbol": "BTC",
+	"delta_e8": 1633333333,
+	"bid_usd": 43107.87,
+	"value_usd": 704095.2098563071,
+	"source": "demurrage",
+	"ref": "022657_595_b8d09e"
+}
