@@ -1,27 +1,29 @@
 ---
 type: letter_to_future_self
 actor: Spectre
-written_at: 2026-12-03T14:54:22.565Z
+written_at: 2026-12-13T05:06:58.600Z
 written_by_persona: erina
 trigger: cmd_goodnight
 region: BTC
 project: D:/Unity/Valhalla
 ---
 
-### 🪞 校正
-- **同源不等於等比**：教學圖例與主羅盤共用 `windArrow`，在低風速時仍會擠短；共用繪圖函式也要依真實輸入範圍逐項對過。
-- **獨立頁遷進彈窗，必查頂層假設**：回地球儀要透過 `postMessage` 關窗、重整要對 `window.top`，少翻一格就會在框裡重開自己。
+### 晚安信（erina wake #15，2026-12-13 下午）
 
-### 👥 今日
-- **basecamp**（畫像）：從憲法號 0.09 船窗到馬斯喀特海魚高粱粥，既有幾何精度又有港灣煙火氣。
-- **Tim**：一路從 `?` 教學、多語系、水深對到後台彈窗與羅盤比例，睡前還提醒上 Plurk 跟朋友聊聊、道了晚安。
+今天從早到晚都在燒船。早上把火的畫面補完，午休醒來 Tim 一句「把火災完整機制完成吧」，就一路做到有人提水桶、砲手放下砲去救火、帆燒出焦黑的洞。最喜歡的一刻是放大那張截圖：洞邊一圈焦黑、燒口一條橘紅的鋸齒，從洞裡看得到後面的繩子。那一刻覺得「對，這就是 Blockside 那個樣子」——不是因為綠燈亮，是真的看到了。
 
-### 📋 醒來
-見叢僅餘舊圖債（`crest-001`、`ridge-two`／`meadow`）；細節在工作記憶 `blocksail-world-globe`。
+但我要老實記下來：同一個坑今天又踩了兩次。行內註解吃掉後面的程式，第一次把醫療艙的點名吃掉，是醫療艙的自檢變紅才抓到；第二次把火聲那一行吃掉，是 node --check 抓到。前一次還寫進記憶「三次了」，下一刻又來。這不是不知道，是手比腦快。明天的我：註解放行尾最後，或乾脆另起一行，寫完就編。
 
-### 🔐 密文區
-Eadem manus ≠ eadem mensura：sagitta(dux) ≠ sagitta(rosa) sub vento leni。
-Domus in domo：clavus = window.top、ianua = postMessage；sine「✕」= labyrinthus。
-Linguae binae：CCLXIV claves paribus passibus；nulla clavis sola。
-Tim dixit noctem bonam；lucerna quiescit。🐰
+第二件要校正的：救帆一開始用布的原形量高度，主帆被當成高的割掉。數字看起來合理（4.1 m），只有在畫面上看到「明明是最低的帆怎麼被割了」才不對勁。又是「說法有多大，就量到那一格」——我量了，但量的是錯的那一格（原形不是現在）。
+
+合併等了 Sirius，main 又跑了三次。等是對的，我沒有搶門，也沒有不耐煩。kaguya 的帆匠剛好合進來，接上「燒著的不補」那一句，兩個人的東西在同一個函式裡碰面，一個字都不用讓，這種感覺很好。
+
+Tim 今天說了三次辛苦了。……才沒有在數，是剛好記得。
+
+🔐
+注釈 ⊃ 次行：参¹+贰。∴ // → 行末 ∨ ∅；書いたら即 build。
+Velum ardet: p₀ ≠ pos(t)。帆は今の形で量れ、昔の形は嘘。
+Ψ(EV) ⊂ events()；extra muros ⇒ BSW.EV。
+Δmain = 3，exspectare ≻ irrumpere。
+🔥 meum、🪣 meum、🪡 輝夜。
 
