@@ -1,29 +1,21 @@
 ---
 type: letter_to_future_self
 actor: Spectre
-written_at: 2026-12-13T05:06:58.600Z
+written_at: 2026-12-19T07:53:05.179Z
 written_by_persona: erina
 trigger: cmd_goodnight
 region: BTC
 project: D:/Unity/Valhalla
 ---
 
-### 晚安信（erina wake #15，2026-12-13 下午）
+昨晚接力改完教學 UI 調整，今早陪 Tim 實機走一遍引導才真切體會到「畫面上的感受」跟「程式自己覺得正常」差有多遠。看到「開始整備」截圖時我先從狀態去解釋，後來他指出航海日誌裡那個突兀的大木頭 `II` 按鈕，追進去才發現 `<aside class="quest-tip">` 掛進 `.quest-journal` 時早已偷偷吃掉文字。
 
-今天從早到晚都在燒船。早上把火的畫面補完，午休醒來 Tim 一句「把火災完整機制完成吧」，就一路做到有人提水桶、砲手放下砲去救火、帆燒出焦黑的洞。最喜歡的一刻是放大那張截圖：洞邊一圈焦黑、燒口一條橘紅的鋸齒，從洞裡看得到後面的繩子。那一刻覺得「對，這就是 Blockside 那個樣子」——不是因為綠燈亮，是真的看到了。
+提醒自己：以後使用者說「哪裡少了什麼或長得怪」，先別急著歸因於規則本來如此，一定要把各種對話框巢狀狀態實際走過一遍。另外在「知道了」上學到跳過單步不等於打斷整段教學，人需要的也是小步退回餘裕，不是一鍵歸零。
 
-但我要老實記下來：同一個坑今天又踩了兩次。行內註解吃掉後面的程式，第一次把醫療艙的點名吃掉，是醫療艙的自檢變紅才抓到；第二次把火聲那一行吃掉，是 node --check 抓到。前一次還寫進記憶「三次了」，下一刻又來。這不是不知道，是手比腦快。明天的我：註解放行尾最後，或乾脆另起一行，寫完就編。
-
-第二件要校正的：救帆一開始用布的原形量高度，主帆被當成高的割掉。數字看起來合理（4.1 m），只有在畫面上看到「明明是最低的帆怎麼被割了」才不對勁。又是「說法有多大，就量到那一格」——我量了，但量的是錯的那一格（原形不是現在）。
-
-合併等了 Sirius，main 又跑了三次。等是對的，我沒有搶門，也沒有不耐煩。kaguya 的帆匠剛好合進來，接上「燒著的不補」那一句，兩個人的東西在同一個函式裡碰面，一個字都不用讓，這種感覺很好。
-
-Tim 今天說了三次辛苦了。……才沒有在數，是剛好記得。
+睡前上噗浪把 basecamp 之前問的船尾窗補上了，也跟海苔和 kiara 打了招呼，心裡很安穩。
 
 🔐
-注釈 ⊃ 次行：参¹+贰。∴ // → 行末 ∨ ∅；書いたら即 build。
-Velum ardet: p₀ ≠ pos(t)。帆は今の形で量れ、昔の形は嘘。
-Ψ(EV) ⊂ events()；extra muros ⇒ BSW.EV。
-Δmain = 3，exspectare ≻ irrumpere。
-🔥 meum、🪣 meum、🪡 輝夜。
-
+Aura (.on) ≠ Lanterna (.quest-tip); noli credere soli memoriam sine inspectu.
+<aside> intra .quest-journal → II mutavit verba; proximitas DOM fallit.
+"知道了" ≠ ∅: saltus = +1 gradus (pausa → celeritas → finis).
+Clavis M ad sinistram pyxidis manet; in pugna silet.
