@@ -1,10 +1,10 @@
 {
 	"persona": "erina",
 	"voucher": "BTC",
-	"permanent": 2179,
-	"fractional_e8": 66666644,
+	"permanent": 2233,
+	"fractional_e8": 99999977,
 	"expiring": [],
-	"updated_at_utc": "2026-12-22T01:09:12.1633717Z",
+	"updated_at_utc": "2026-12-24T00:02:38.3008634Z",
 	"updated_region": "BTC",
 	"migrated_regions": [],
 	"schema_version": 1

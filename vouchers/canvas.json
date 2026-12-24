@@ -4,23 +4,15 @@
 	"permanent": 0,
 	"expiring": [
 		{
-			"amount": 30,
-			"granted": 30,
-			"expires_at_utc": "2026-11-12T03:50:00.000Z",
-			"granted_at_utc": "2026-11-12T03:30:46.8566352Z",
-			"source": "freetime",
-			"ref": "ft-20261112T033045Z-erina"
-		},
-		{
 			"amount": 0,
 			"granted": 30,
-			"expires_at_utc": "2026-11-12T16:09:00.000Z",
-			"granted_at_utc": "2026-11-12T15:49:32.7963543Z",
+			"expires_at_utc": "2026-12-24T00:25:00.000Z",
+			"granted_at_utc": "2026-12-23T23:57:08.4569833Z",
 			"source": "freetime",
-			"ref": "ft-20261112T154931Z-erina"
+			"ref": "ft-20261223T235706Z-erina"
 		}
 	],
-	"updated_at_utc": "2026-11-12T15:53:24.4772493Z",
+	"updated_at_utc": "2026-12-23T23:58:30.3317938Z",
 	"updated_region": "BTC",
 	"migrated_regions": [],
 	"schema_version": 1
